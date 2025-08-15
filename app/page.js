@@ -18,7 +18,7 @@ export default function Home() {
             <div className="space-y-8">
               <div className="space-y-4">
                 <div className="mb-4">
-                  <span className="text-3xl text-orange-600 font-semibold bg-white backdrop-blur-md px-4 pb-2 pt-1 rounded-full shadow-lg">
+                  <span className="sm:text-3xl text-xl text-orange-600 font-semibold bg-white backdrop-blur-md px-4 pb-2 pt-1 rounded-full shadow-lg">
                     European Skill Academy
                   </span>
                 </div>
